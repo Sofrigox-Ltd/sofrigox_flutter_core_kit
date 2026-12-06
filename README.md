@@ -3,7 +3,7 @@
 Unified Flutter entry point for first-launch onboarding, privacy consent
 (analytics / crash), Google UMP + ATT, runtime permissions, and AdMob.
 
-Author: Sofrigox LTD · License: Apache-2.0
+License: Apache-2.0
 
 ## Quick start
 
@@ -59,8 +59,3 @@ See [`example/`](example/). Switch `DemoMode` in `example/lib/main.dart`:
 - `allGranted` — privacy + ads allowed
 - `allDenied` — analytics/crash/ads denied (providers stay off)
 - `eeaUmp` — UMP step shown until completed
-
-## Migration from sofrigox_flutter_consent / onboarding
-
-Those packages re-export the absorbed APIs from this kit during the
-transition. Prefer depending on `sofrigox_flutter_core_kit` directly.
