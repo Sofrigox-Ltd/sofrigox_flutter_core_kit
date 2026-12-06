@@ -1,0 +1,1 @@
+# sofrigox_flutter_core_kit
